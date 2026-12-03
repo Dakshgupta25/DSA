@@ -218,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [2038-remove-colored-pieces-if-both-neighbors-are-the-same-color](https://github.com/Dakshgupta25/DSA/tree/master/2038-remove-colored-pieces-if-both-neighbors-are-the-same-color) |
 | [2413-smallest-even-multiple](https://github.com/Dakshgupta25/DSA/tree/master/2413-smallest-even-multiple) |
 | [2614-prime-in-diagonal](https://github.com/Dakshgupta25/DSA/tree/master/2614-prime-in-diagonal) |
+| [3001-minimum-moves-to-capture-the-queen](https://github.com/Dakshgupta25/DSA/tree/master/3001-minimum-moves-to-capture-the-queen) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/Dakshgupta25/DSA/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3227-vowels-game-in-a-string](https://github.com/Dakshgupta25/DSA/tree/master/3227-vowels-game-in-a-string) |
 | [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/Dakshgupta25/DSA/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
@@ -800,4 +801,8 @@ A collection of LeetCode questions to ace the coding interview! -
 | ------- |
 | [0051-n-queens](https://github.com/Dakshgupta25/DSA/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/Dakshgupta25/DSA/tree/master/0052-n-queens-ii) |
+## Enumeration
+|  |
+| ------- |
+| [3001-minimum-moves-to-capture-the-queen](https://github.com/Dakshgupta25/DSA/tree/master/3001-minimum-moves-to-capture-the-queen) |
 <!---LeetCode Topics End-->
