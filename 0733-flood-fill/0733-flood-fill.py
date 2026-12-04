@@ -7,11 +7,12 @@ class Solution(object):
         :type color: int
         :rtype: List[List[int]]
         """
-        n=len(image)
-        m=len(image[0])
+        n,m=len(image),len(image[0])
         og=image[sr][sc]
+
         visited=[[0]*m for _ in range(n)]
         direction=[[-1,0],[1,0],[0,-1],[0,1]]
+
         def bfs(i,j):
             if i<0 or j<0 or i>=n or j>=m or visited[i][j]:
                 return 
