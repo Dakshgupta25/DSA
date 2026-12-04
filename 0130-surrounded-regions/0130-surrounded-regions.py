@@ -10,11 +10,9 @@ class Solution(object):
         visited=[[0]*m for _ in range(n)]
 
         def dfs(i,j):
-            if i<0 or i>=n or j<0 or j>=m or visited[i][j]:
+            if i<0 or i>=n or j<0 or j>=m or visited[i][j] or board[i][j]!="O":
                 return
             
-            if board[i][j]!="O":
-                return
             visited[i][j]=1
 
             res[i][j]="O"
