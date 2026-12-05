@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0003-longest-substring-without-repeating-characters](https://github.com/Dakshgupta25/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Dakshgupta25/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Dakshgupta25/DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0127-word-ladder](https://github.com/Dakshgupta25/DSA/tree/master/0127-word-ladder) |
 | [0133-clone-graph](https://github.com/Dakshgupta25/DSA/tree/master/0133-clone-graph) |
 | [0139-word-break](https://github.com/Dakshgupta25/DSA/tree/master/0139-word-break) |
 | [0169-majority-element](https://github.com/Dakshgupta25/DSA/tree/master/0169-majority-element) |
@@ -236,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0044-wildcard-matching](https://github.com/Dakshgupta25/DSA/tree/master/0044-wildcard-matching) |
 | [0072-edit-distance](https://github.com/Dakshgupta25/DSA/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/Dakshgupta25/DSA/tree/master/0115-distinct-subsequences) |
+| [0127-word-ladder](https://github.com/Dakshgupta25/DSA/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/Dakshgupta25/DSA/tree/master/0139-word-break) |
 | [0516-longest-palindromic-subsequence](https://github.com/Dakshgupta25/DSA/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/Dakshgupta25/DSA/tree/master/0583-delete-operation-for-two-strings) |
@@ -617,6 +619,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0101-symmetric-tree](https://github.com/Dakshgupta25/DSA/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/Dakshgupta25/DSA/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Dakshgupta25/DSA/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0127-word-ladder](https://github.com/Dakshgupta25/DSA/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/Dakshgupta25/DSA/tree/master/0130-surrounded-regions) |
 | [0133-clone-graph](https://github.com/Dakshgupta25/DSA/tree/master/0133-clone-graph) |
 | [0199-binary-tree-right-side-view](https://github.com/Dakshgupta25/DSA/tree/master/0199-binary-tree-right-side-view) |
@@ -822,4 +825,8 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/Dakshgupta25/DSA/tree/master/0802-find-eventual-safe-states) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/Dakshgupta25/DSA/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
