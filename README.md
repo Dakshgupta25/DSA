@@ -584,6 +584,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0695-max-area-of-island](https://github.com/Dakshgupta25/DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Dakshgupta25/DSA/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/Dakshgupta25/DSA/tree/master/0785-is-graph-bipartite) |
+| [0802-find-eventual-safe-states](https://github.com/Dakshgupta25/DSA/tree/master/0802-find-eventual-safe-states) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Dakshgupta25/DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1020-number-of-enclaves](https://github.com/Dakshgupta25/DSA/tree/master/1020-number-of-enclaves) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/Dakshgupta25/DSA/tree/master/1319-number-of-operations-to-make-network-connected) |
@@ -631,6 +632,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0695-max-area-of-island](https://github.com/Dakshgupta25/DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Dakshgupta25/DSA/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/Dakshgupta25/DSA/tree/master/0785-is-graph-bipartite) |
+| [0802-find-eventual-safe-states](https://github.com/Dakshgupta25/DSA/tree/master/0802-find-eventual-safe-states) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Dakshgupta25/DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/Dakshgupta25/DSA/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Dakshgupta25/DSA/tree/master/1020-number-of-enclaves) |
@@ -667,6 +669,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0547-number-of-provinces](https://github.com/Dakshgupta25/DSA/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/Dakshgupta25/DSA/tree/master/0684-redundant-connection) |
 | [0785-is-graph-bipartite](https://github.com/Dakshgupta25/DSA/tree/master/0785-is-graph-bipartite) |
+| [0802-find-eventual-safe-states](https://github.com/Dakshgupta25/DSA/tree/master/0802-find-eventual-safe-states) |
 | [0997-find-the-town-judge](https://github.com/Dakshgupta25/DSA/tree/master/0997-find-the-town-judge) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/Dakshgupta25/DSA/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1791-find-center-of-star-graph](https://github.com/Dakshgupta25/DSA/tree/master/1791-find-center-of-star-graph) |
@@ -688,6 +691,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | ------- |
 | [0207-course-schedule](https://github.com/Dakshgupta25/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Dakshgupta25/DSA/tree/master/0210-course-schedule-ii) |
+| [0802-find-eventual-safe-states](https://github.com/Dakshgupta25/DSA/tree/master/0802-find-eventual-safe-states) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -810,4 +814,12 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [3001-minimum-moves-to-capture-the-queen](https://github.com/Dakshgupta25/DSA/tree/master/3001-minimum-moves-to-capture-the-queen) |
+## Kosaraju's Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/Dakshgupta25/DSA/tree/master/0802-find-eventual-safe-states) |
+## Tarjan's SCC Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/Dakshgupta25/DSA/tree/master/0802-find-eventual-safe-states) |
 <!---LeetCode Topics End-->
