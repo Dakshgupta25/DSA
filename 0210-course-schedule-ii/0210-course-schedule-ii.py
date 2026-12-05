@@ -1,27 +1,29 @@
 class Solution(object):
     def findOrder(self, n, pre):
-        indegree=[0]*n
-        adj=[[] for _ in range(n)]
+        
+        adj=[[] for i in range(n)]
+        visited=[0]*n
+        inorder=[0]*n
+        res=[]
 
         for i,j in pre:
-            adj[j].append(i)
+            adj[i].append(j)
+            inorder[j]+=1
         
-        for i in range(n):
-            for j in adj[i]:
-                indegree[j]+=1
-        
-        res=[]
         queue=deque([])
         for i in range(n):
-            if indegree[i]==0:
+            if inorder[i]==0:
                 queue.append(i)
+                res.append(i)
         
         while queue:
             node=queue.popleft()
-            res.append(node)
+            visited[node]=1
             for i in adj[node]:
-                indegree[i]-=1
-                if indegree[i]==0:
+                inorder[i]-=1
+                if inorder[i]==0:
                     queue.append(i)
-        return [] if len(res)!=n else res
-        
+                    res.append(i)
+        if len(res)==n:
+            return res[::-1]
+        return []
