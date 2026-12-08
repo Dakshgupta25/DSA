@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Dakshgupta25/DSA/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/Dakshgupta25/DSA/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/Dakshgupta25/DSA/tree/master/0014-longest-common-prefix) |
 | [0031-next-permutation](https://github.com/Dakshgupta25/DSA/tree/master/0031-next-permutation) |
 | [0039-combination-sum](https://github.com/Dakshgupta25/DSA/tree/master/0039-combination-sum) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! -
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Dakshgupta25/DSA/tree/master/0011-container-with-most-water) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Dakshgupta25/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0031-next-permutation](https://github.com/Dakshgupta25/DSA/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/Dakshgupta25/DSA/tree/master/0042-trapping-rain-water) |
@@ -171,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! -
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Dakshgupta25/DSA/tree/master/0011-container-with-most-water) |
 | [0044-wildcard-matching](https://github.com/Dakshgupta25/DSA/tree/master/0044-wildcard-matching) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Dakshgupta25/DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0624-maximum-distance-in-arrays](https://github.com/Dakshgupta25/DSA/tree/master/0624-maximum-distance-in-arrays) |
