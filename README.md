@@ -290,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0064-minimum-path-sum](https://github.com/Dakshgupta25/DSA/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/Dakshgupta25/DSA/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/Dakshgupta25/DSA/tree/master/0072-edit-distance) |
+| [0095-unique-binary-search-trees-ii](https://github.com/Dakshgupta25/DSA/tree/master/0095-unique-binary-search-trees-ii) |
 | [0115-distinct-subsequences](https://github.com/Dakshgupta25/DSA/tree/master/0115-distinct-subsequences) |
 | [0120-triangle](https://github.com/Dakshgupta25/DSA/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Dakshgupta25/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -562,6 +563,7 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Dakshgupta25/DSA/tree/master/0094-binary-tree-inorder-traversal) |
+| [0095-unique-binary-search-trees-ii](https://github.com/Dakshgupta25/DSA/tree/master/0095-unique-binary-search-trees-ii) |
 | [0100-same-tree](https://github.com/Dakshgupta25/DSA/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Dakshgupta25/DSA/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/Dakshgupta25/DSA/tree/master/0102-binary-tree-level-order-traversal) |
@@ -620,6 +622,7 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Dakshgupta25/DSA/tree/master/0094-binary-tree-inorder-traversal) |
+| [0095-unique-binary-search-trees-ii](https://github.com/Dakshgupta25/DSA/tree/master/0095-unique-binary-search-trees-ii) |
 | [0100-same-tree](https://github.com/Dakshgupta25/DSA/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Dakshgupta25/DSA/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/Dakshgupta25/DSA/tree/master/0102-binary-tree-level-order-traversal) |
@@ -799,6 +802,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0052-n-queens-ii](https://github.com/Dakshgupta25/DSA/tree/master/0052-n-queens-ii) |
 | [0078-subsets](https://github.com/Dakshgupta25/DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Dakshgupta25/DSA/tree/master/0090-subsets-ii) |
+| [0095-unique-binary-search-trees-ii](https://github.com/Dakshgupta25/DSA/tree/master/0095-unique-binary-search-trees-ii) |
 | [0494-target-sum](https://github.com/Dakshgupta25/DSA/tree/master/0494-target-sum) |
 ## Bracket Sequences
 |  |
@@ -910,4 +914,8 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [1192-critical-connections-in-a-network](https://github.com/Dakshgupta25/DSA/tree/master/1192-critical-connections-in-a-network) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/Dakshgupta25/DSA/tree/master/0095-unique-binary-search-trees-ii) |
 <!---LeetCode Topics End-->
