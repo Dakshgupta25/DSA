@@ -1,18 +1,24 @@
+
 class Solution(object):
     def wordBreak(self, s, wordDict):
+        words = set(wordDict)
+        dp = {}
 
-        wordSet = set(wordDict)
+        def solve(i):
+            if i == len(s):
+                return True
 
-        dp = [False] * (len(s) + 1)
-        dp[0] = True
+            if i in dp:
+                return dp[i]
 
-        for i in range(1, len(s) + 1):
+            for j in range(i + 1, len(s) + 1):
+                word = s[i:j]
 
-            for j in range(i):
-
-                if dp[j] and s[j:i] in wordSet:
+                if word in words and solve(j):
                     dp[i] = True
-                    break
+                    return True
 
-        return dp[len(s)]
-        
+            dp[i] = False
+            return False
+
+        return solve(0)
