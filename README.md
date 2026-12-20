@@ -177,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0061-rotate-list](https://github.com/Dakshgupta25/DSA/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/Dakshgupta25/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Dakshgupta25/DSA/tree/master/0088-merge-sorted-array) |
+| [0541-reverse-string-ii](https://github.com/Dakshgupta25/DSA/tree/master/0541-reverse-string-ii) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Dakshgupta25/DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0832-flipping-an-image](https://github.com/Dakshgupta25/DSA/tree/master/0832-flipping-an-image) |
 | [0881-boats-to-save-people](https://github.com/Dakshgupta25/DSA/tree/master/0881-boats-to-save-people) |
@@ -261,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0139-word-break](https://github.com/Dakshgupta25/DSA/tree/master/0139-word-break) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Dakshgupta25/DSA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0516-longest-palindromic-subsequence](https://github.com/Dakshgupta25/DSA/tree/master/0516-longest-palindromic-subsequence) |
+| [0541-reverse-string-ii](https://github.com/Dakshgupta25/DSA/tree/master/0541-reverse-string-ii) |
 | [0583-delete-operation-for-two-strings](https://github.com/Dakshgupta25/DSA/tree/master/0583-delete-operation-for-two-strings) |
 | [1092-shortest-common-supersequence](https://github.com/Dakshgupta25/DSA/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/Dakshgupta25/DSA/tree/master/1143-longest-common-subsequence) |
